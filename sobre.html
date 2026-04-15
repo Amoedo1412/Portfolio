@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mim | Rafael Amoedo</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body { padding-top: 100px; } /* Push content below fixed nav */
+    </style>
+</head>
+<body>
+    
+    <div id="cursor"></div>
+    <div id="cursor-follower"></div>
+    
+    <canvas id="particles-canvas"></canvas>
+
+    <nav>
+        <a href="index.html" class="logo">AMOEDO<span class="highlight">.</span></a>
+        <div class="nav-links mono">
+            <a href="sobre.html" class="active">01. Sobre</a>
+            <a href="projetos.html">02. Projetos</a>
+            <a href="contactos.html">03. Contacto</a>
+        </div>
+    </nav>
+
+    <div class="container animate-section">
+        
+        <!-- SOBRE MIM -->
+        <section id="about">
+            <h2 class="section-title"><span class="mono highlight">01.</span> Sobre mim</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>
+                        Olá! O meu nome é Rafael Amoedo. O meu interesse por tecnologia e integração de sistemas levou-me ao desenvolvimento de software focado na resolução de problemas reais, nomeadamente projetos de desenvolvimento académico no ISCAC.
+                    </p>
+                    <p>
+                        Trabalho primariamente com linguagens como TypeScript e Python para estruturar ambientes sólidos e seguros, quer sejam plataformas de restauração integradas ou painéis de dashboard e manipulação de métricas. Atualmente, tenho explorado a criação de experiências Single-Page de alto rendimento e UI/UX refinado em Javascript/HTML nativo para projetos corporativos de clientes locais.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SKILLS -->
+        <section id="skills" style="padding-top: 40px;">
+            <h2 class="section-title"><span class="mono highlight">#</span> Tecnologias</h2>
+            <div style="max-width: 600px;">
+                <p style="color: var(--text-secondary); margin-bottom: 2rem;">Aqui estão algumas das tecnologias com as quais tenho trabalhado recentemente:</p>
+                <div class="skills-list mono">
+                    <span class="skill-tag">HTML5 & CSS</span>
+                    <span class="skill-tag">TypeScript</span>
+                    <span class="skill-tag">Python</span>
+                    <span class="skill-tag">SQL</span>
+                    <span class="skill-tag">Git & GitHub</span>
+                    <span class="skill-tag">Gestão de Projetos</span>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>

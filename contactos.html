@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos | Rafael Amoedo</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style> 
+        body { padding-top: 100px; display: flex; flex-direction: column; min-height: 100vh; } 
+        .container { flex: 1; display: flex; align-items: center; justify-content: center; }
+    </style>
+</head>
+<body>
+    
+    <div id="cursor"></div>
+    <div id="cursor-follower"></div>
+    
+    <canvas id="particles-canvas"></canvas>
+
+    <nav>
+        <a href="index.html" class="logo">AMOEDO<span class="highlight">.</span></a>
+        <div class="nav-links mono">
+            <a href="sobre.html">01. Sobre</a>
+            <a href="projetos.html">02. Projetos</a>
+            <a href="contactos.html" class="active">03. Contacto</a>
+        </div>
+    </nav>
+
+    <div class="container animate-section">
+        
+        <!-- CONTACTO -->
+        <section id="contact" style="padding: 0;">
+            <p class="mono highlight" style="font-size: 1.2rem; margin-bottom: 0.5rem;">03. O que se segue?</p>
+            <h2 style="font-size: 4rem; line-height: 1.1; margin-bottom: 1.5rem; color: var(--text-primary);">Bora Falar.</h2>
+            <p style="font-size: 1.25rem;">
+                A minha caixa de correio está sempre aberta. Quer tenhas um projeto em mente, parcerias estudantis ou apenas queiras trocar umas impressões sobre tecnologia, farei o meu melhor para te responder.
+            </p>
+            <div style="display: flex; gap: 1rem; justify-content: center; margin-top: 3rem;">
+                <a href="mailto:exemplo@email.com" class="btn btn-primary" style="font-size: 1.1rem; padding: 1rem 2rem;">Dizer Olá (Email)</a>
+                <a href="https://github.com/Amoedo1412" target="_blank" class="btn btn-outline" style="display: flex; gap: 0.5rem; align-items: center; font-size: 1.1rem; padding: 1rem 2rem;">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                    Ver Repositório
+                </a>
+            </div>
+        </section>
+
+    </div>
+
+    <footer style="text-align: center; padding: 2rem 0; color: var(--text-secondary); font-family: var(--font-mono); font-size: 0.85rem; width: 100%;" class="mono">
+        <p><a href="https://github.com/Amoedo1412" target="_blank" style="color: inherit;">Desenhado e Projetado por Rafael Amoedo</a></p>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>

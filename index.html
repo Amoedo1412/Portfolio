@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rafael Amoedo | Portfolio</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div id="cursor"></div>
+    <div id="cursor-follower"></div>
+    
+    <canvas id="particles-canvas"></canvas>
+
+    <nav>
+        <a href="index.html" class="logo">AMOEDO<span class="highlight">.</span></a>
+        <div class="nav-links mono">
+            <a href="sobre.html">01. Sobre</a>
+            <a href="projetos.html">02. Projetos</a>
+            <a href="contactos.html">03. Contacto</a>
+        </div>
+    </nav>
+
+    <!-- 1. HERO -->
+    <header id="hero" class="animate-section">
+        <p class="hero-greeting mono">Olá, o meu nome é</p>
+        <h1 class="hero-name">Rafael Amoedo.</h1>
+        <h2 class="hero-subtitle">
+            <span id="typewriter"></span><span style="animation: blink 1s infinite;">|</span>
+        </h2>
+        <style>
+            @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+        </style>
+        <p class="hero-desc">
+            Sou focado em construir aplicações e experiências digitais integradas. Interesso-me por resolver problemas reais através do código, desde painéis de gestão empresariais a arquiteturas robustas em TypeScript e Python.
+        </p>
+        <div class="hero-buttons">
+            <a href="contactos.html" class="btn btn-primary">Diga Olá</a>
+            <a href="https://github.com/Amoedo1412" target="_blank" class="btn btn-outline">Ver GitHub</a>
+        </div>
+    </header>
+
+    <script src="main.js"></script>
+</body>
+</html>
